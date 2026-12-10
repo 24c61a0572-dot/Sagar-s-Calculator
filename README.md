@@ -4,6 +4,9 @@
 This is my first Python GUI project.
 I created this calculator to improve my
 programming and practical development skills.
+## Application Screenshot
+
+![Smart Calculator](Sagar's%20Calculator.png)
 
 ## Features
 - Basic arithmetic operations
